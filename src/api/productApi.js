@@ -1,10 +1,11 @@
-export const getProducts = async () => {
-  const response = await fetch("https://dummyjson.com/products");
 
-  if (!response.ok) {
-    throw new Error("Ошибка загрузки товаров");
-  }
+export const getProductById = async (id) => {
+    const response = await fetch(`https://dummyjson.com/products/${id}`);
 
-  const data = await response.json();
-  return data.products;
-};
+    if (!response.ok) {
+        throw new Error("Ошибка загрузки товара");
+    }
+
+    return await response.json();
+}
+

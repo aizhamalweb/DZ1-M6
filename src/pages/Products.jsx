@@ -11,8 +11,9 @@ function Products() {
       <div style={{
         display: "flex",
         flexWrap: "wrap",
-        gap: "20px"
-      }}>
+        gap: "20px",
+        justifyContent: "center"
+        }}>
         {products.map((item) => (
           <ProductCard key={item.id} item={item} />
         ))}
