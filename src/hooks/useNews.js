@@ -1,6 +1,5 @@
 import { getPosts, getPostById, getCommentsByPost } from "../api/newsApi";
 
-// список новостей + пагинация
 export const newsLoader = async ({ request }) => {
   const url = new URL(request.url);
   const page = Number(url.searchParams.get("page")) || 0;
