@@ -8,6 +8,7 @@ import ProductDetail from "../pages/ProductDetail";
 import News from "../pages/News";
 import NewsDetail from "../pages/NewsDetail";
 import { newsLoader, newsDetailLoader } from "../hooks/useNews";
+import Catalog from "../pages/Catalog";
 
 export const router = createBrowserRouter([
   {
@@ -37,6 +38,10 @@ export const router = createBrowserRouter([
         path: "news/:id",
         element: <NewsDetail />,
         loader: newsDetailLoader
+      },
+      {
+        path: "catalog",
+        element: <Catalog />,
       },
       {
         path: "cart",
